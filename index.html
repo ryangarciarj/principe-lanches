@@ -797,12 +797,22 @@
       width: 38px;
       height: 38px;
       border-radius: 50%;
-      background: linear-gradient(135deg, var(--accent), var(--status-closed));
+      background: #ffffff; color: #000000;
       display: grid;
       place-items: center;
       font-weight: 800;
       font-size: 0.9rem;
     }
+
+
+    .google-badge{display:inline-flex;align-items:center;gap:10px;background:#ffffff;color:#000000;border-radius:999px;padding:10px 18px;font-weight:800;margin:6px auto 0}
+    .google-badge .gb-stars{letter-spacing:2px;font-size:.95rem}
+    .google-badge small{font-weight:600;color:#333}
+    .stars .dim{opacity:.28}
+    .review-meta{font-size:.78rem;color:var(--text-2)}
+    .review-detail{font-size:.8rem;color:var(--text-1);border:1px solid var(--border);border-radius:999px;padding:6px 12px;align-self:flex-start}
+    .reviews-source{text-align:center;margin-top:28px;color:var(--text-2);font-size:.9rem}
+    .reviews-source .btn{margin-top:14px}
 
     /* Info / Horarios */
     .info-grid {
@@ -2140,51 +2150,94 @@ footer{border-top:1px solid rgba(255,255,255,.18);padding-bottom:calc(28px + env
       </div>
     </section>
 
-    <!-- Depoimentos -->
+    <!-- Avaliações reais do Google -->
     <section id="depoimentos">
       <div class="container">
         <div class="section-head reveal">
           <span class="section-tag">Quem Provou</span>
-          <h2>O que dizem os clientes</h2>
-          <p>Depoimentos fictícios apenas para exemplo de layout.</p>
+          <h2>O que dizem no Google</h2>
+          <p>Avaliações reais do Google, do jeito que os clientes escreveram.</p>
+          <div class="google-badge" role="img" aria-label="Nota 4,8 de 5, com 22 avaliações no Google"><span>4,8</span><span class="gb-stars" aria-hidden="true">★★★★★</span><small>22 avaliações no Google</small></div>
         </div>
 
         <div class="reviews-grid">
           <article class="review-card reveal">
-            <div class="stars" aria-label="5 de 5 estrelas">★★★★★</div>
-            <blockquote>“O Príncipe Duplo Bacon chegou super quente e a carne estava no ponto perfeito. A maionese defumada faz toda a diferença!”</blockquote>
+            <div class="stars" role="img" aria-label="5 de 5 estrelas">★★★★★</div>
+            <blockquote>“Lanches variados, gostosos e com valor acessível. Local limpo e organizado. Super indico!”</blockquote>
             <div class="reviewer">
-              <div class="avatar" aria-hidden="true">M</div>
+              <div class="avatar" aria-hidden="true">J</div>
               <div>
-                <strong>Mariana S.</strong>
-                <div style="font-size: 0.78rem; color: var(--text-2);">Cliente exemplo</div>
+                <strong>Jonatas Almeida</strong>
+                <div class="review-meta">4 anos atrás · Google</div>
               </div>
             </div>
           </article>
 
           <article class="review-card reveal">
-            <div class="stars" aria-label="5 de 5 estrelas">★★★★★</div>
-            <blockquote>“O Combo Casal salvou o domingo à noite aqui em casa. Batata crocante de verdade e milk-shake bem cremoso.”</blockquote>
+            <div class="stars" role="img" aria-label="5 de 5 estrelas">★★★★★</div>
+            <blockquote>“Muito bom lanche exelente e os propietarios sempre nos trata super bem recomendo”</blockquote>
             <div class="reviewer">
               <div class="avatar" aria-hidden="true">R</div>
               <div>
-                <strong>Rafael T.</strong>
-                <div style="font-size: 0.78rem; color: var(--text-2);">Cliente exemplo</div>
+                <strong>Roberta Listo</strong>
+                <div class="review-meta">8 anos atrás · Google</div>
               </div>
             </div>
           </article>
 
           <article class="review-card reveal">
-            <div class="stars" aria-label="5 de 5 estrelas">★★★★★</div>
-            <blockquote>“Virei fã do Smash Cheddar Melt e dos anéis de cebola. Atendimento rápido e tudo muito bem embalado.”</blockquote>
+            <div class="stars" role="img" aria-label="5 de 5 estrelas">★★★★★</div>
+            <blockquote>“Tudo feito com muito capricho.”</blockquote>
+            <div class="review-detail">Comida 5 · Serviço 5 · Ambiente 5</div>
             <div class="reviewer">
-              <div class="avatar" aria-hidden="true">C</div>
+              <div class="avatar" aria-hidden="true">E</div>
               <div>
-                <strong>Camila R.</strong>
-                <div style="font-size: 0.78rem; color: var(--text-2);">Cliente exemplo</div>
+                <strong>Elaine Rafael</strong>
+                <div class="review-meta">um ano atrás · Google</div>
               </div>
             </div>
           </article>
+
+          <article class="review-card reveal">
+            <div class="stars" role="img" aria-label="5 de 5 estrelas">★★★★★</div>
+            <blockquote>“Ótimo com qualidade e sabores incomparáveis”</blockquote>
+            <div class="reviewer">
+              <div class="avatar" aria-hidden="true">J</div>
+              <div>
+                <strong>Josias Guimarães</strong>
+                <div class="review-meta">4 anos atrás · Google</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card reveal">
+            <div class="stars" role="img" aria-label="4 de 5 estrelas">★★★★<span class="dim">★</span></div>
+            <blockquote>“Eu gostei.Ambiente tranquilo.”</blockquote>
+            <div class="reviewer">
+              <div class="avatar" aria-hidden="true">R</div>
+              <div>
+                <strong>Raquel Fernandes</strong>
+                <div class="review-meta">6 anos atrás · Google</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card reveal">
+            <div class="stars" role="img" aria-label="4 de 5 estrelas">★★★★<span class="dim">★</span></div>
+            <blockquote>“Bom lanche e preços em conta.”</blockquote>
+            <div class="reviewer">
+              <div class="avatar" aria-hidden="true">A</div>
+              <div>
+                <strong>Alexandro Barros (Alex)</strong>
+                <div class="review-meta">6 anos atrás · Google</div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="reviews-source reveal">
+          <p>Avaliações reais do Google</p>
+          <a class="btn btn-primary" href="https://maps.app.goo.gl/DYGinLnBLrwSEhme8?g_st=ac" target="_blank" rel="noopener noreferrer">Ver no Google Maps</a>
         </div>
       </div>
     </section>
@@ -2247,7 +2300,7 @@ footer{border-top:1px solid rgba(255,255,255,.18);padding-bottom:calc(28px + env
   <footer>
     <div class="container">
       <div class="footer-brand"><svg class="logo-mark footer-logo" viewBox="0 0 96 104" role="img" aria-label="Logo Príncipe's Lanches: hambúrguer com coroa"><g class="crown-g"><circle cx="21" cy="13" r="4.6" fill="currentColor"/><circle cx="48" cy="8" r="5.2" fill="currentColor"/><circle cx="75" cy="13" r="4.6" fill="currentColor"/><path d="M17 37 L22.5 15.5 L36 27 L48 12.5 L60 27 L73.5 15.5 L79 37 Q79 40.5 75.5 40.5 H20.5 Q17 40.5 17 37 Z" fill="currentColor"/><path d="M48 21 L53 27.5 L48 34 L43 27.5 Z" style="fill:var(--logo-bg,#000)"/><circle cx="30" cy="31" r="2.6" style="fill:var(--logo-bg,#000)"/><circle cx="66" cy="31" r="2.6" style="fill:var(--logo-bg,#000)"/><rect x="16" y="42" width="64" height="6.5" rx="3.25" fill="currentColor"/><circle cx="28" cy="45.25" r="1.7" style="fill:var(--logo-bg,#000)"/><circle cx="48" cy="45.25" r="1.7" style="fill:var(--logo-bg,#000)"/><circle cx="68" cy="45.25" r="1.7" style="fill:var(--logo-bg,#000)"/></g><path d="M13 66 C13 53 28.5 49 48 49 C67.5 49 83 53 83 66 Z" fill="currentColor"/><path d="M24 58 C29 53.5 37 51.5 45 51.3" fill="none" style="stroke:var(--logo-bg,#000)" stroke-width="2.6" stroke-linecap="round" opacity=".85"/><g style="fill:var(--logo-bg,#000)"><ellipse cx="36" cy="58" rx="3" ry="1.7" transform="rotate(-18 36 58)"/><ellipse cx="52" cy="56" rx="3" ry="1.7" transform="rotate(14 52 56)"/><ellipse cx="66" cy="60" rx="3" ry="1.7" transform="rotate(-12 66 60)"/></g><path d="M11 68.5 H85 L78 74.5 Q74 78 70 74.8 L64 70.5 Q60 79 54.5 75 L48 71 Q43 78.5 37.5 74.8 L31 70.5 Q26 76.5 21.5 73.5 L16 70 Z" fill="currentColor" opacity=".62"/><path d="M13 78.5 Q20 74.8 27 78.5 Q34 82.2 41 78.5 Q48 74.8 55 78.5 Q62 82.2 69 78.5 Q76 74.8 83 78.5 L83 82 Q76 85.7 69 82 Q62 78.3 55 82 Q48 85.7 41 82 Q34 78.3 27 82 Q20 85.7 13 82 Z" fill="currentColor" opacity=".38"/><rect x="12" y="84" width="72" height="5.5" rx="2.75" fill="currentColor"/><path d="M16 92.5 H80 C80 97.5 66 100 48 100 C30 100 16 97.5 16 92.5 Z" fill="currentColor" opacity=".8"/></svg><span>Príncipe's Lanches</span></div>
-      <p>Príncipe's Lanches — São Luiz Gonzaga, Nova Iguaçu - RJ, 26032-830. Cardápio e pedidos de demonstração; horários e depoimentos são exemplos.</p>
+      <p>Príncipe's Lanches — São Luiz Gonzaga, Nova Iguaçu - RJ, 26032-830. Comentários reais do Google; cardápio, pedidos e horários de demonstração.</p>
       <p>© 2026 Príncipe's Lanches — Todos os direitos reservados.</p>
     </div>
   </footer>
